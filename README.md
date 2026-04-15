@@ -35,13 +35,13 @@ A simple Python-based utility tool that performs basic file analysis and network
 ## ▶️ How to Run
 
 1. Clone the repository:
-git clone https://github.com/yourusername/network-file-utility
+git clone https://github.com/chandanabrol/Network-File-Utility
 
 2. Navigate to the folder:
-cd network-file-utility
+cd Network-File-Utility
 
 3. Run the script:
-python your_script_name.py
+python network-file-utility.py
 
 4. Follow the prompts:
 - Enter file path  
